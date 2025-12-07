@@ -20,7 +20,7 @@ A responsive, modern web application built with React + Vite to raise awareness 
 
 1. Clone the repository or navigate to the project directory:
 ```bash
-cd "D:\Interhshala Assignment"
+cd "Your Path"
 ```
 
 2. Install dependencies:
